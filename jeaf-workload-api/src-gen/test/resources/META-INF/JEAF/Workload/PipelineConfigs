@@ -1,0 +1,4 @@
+com.anaptecs.jeaf.workload.test.DefaultPipeline
+com.anaptecs.jeaf.workload.test.ElasticPipeline
+com.anaptecs.jeaf.workload.test.MinimalPipeline
+com.anaptecs.jeaf.workload.test.StaticPipeline

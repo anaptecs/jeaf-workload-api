@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+	<modelVersion>4.0.0</modelVersion>
+
+	<!-- Parent POM contains all general settings for building and releasing of all JEAF projects. -->
+	<parent>
+		<groupId>com.anaptecs.jeaf</groupId>
+		<artifactId>jeaf-module-project-parent</artifactId>
+		<version>1.9.1-SNAPSHOT</version>
+	</parent>
+
+	<groupId>com.anaptecs.jeaf.workload</groupId>
+	<artifactId>jeaf-workload-api-project</artifactId>
+	<version>1.8.1-SNAPSHOT</version>
+	<packaging>pom</packaging>
+	<name>JEAF Workload API Project</name>
+	<description>JEAF Workload API project defines generic interface that can be used in high load production systems to prevent overload.</description>
+	<url>https://www.anaptecs.de/jeaf</url>
+
+	<scm>
+		<connection>scm:git:https://github.com/anaptecs/jeaf-workload-api.git</connection>
+		<developerConnection>scm:git:https://github.com/anaptecs/jeaf-workload-api.git</developerConnection>
+		<url>https://github.com/anaptecs/jeaf-workload-api</url>
+		<tag>HEAD</tag>
+	</scm>
+	
+	<distributionManagement>
+		<snapshotRepository>
+			<id>github</id>
+			<url>https://maven.pkg.github.com/anaptecs/jeaf-workload-api</url>
+		</snapshotRepository>
+	</distributionManagement>
+
+	<properties>
+		<jeaf.x-fun.api.version>1.8.0</jeaf.x-fun.api.version>
+		<!-- Currently only required for test purposes -->
+		<jeaf.x-fun.impl.version>1.8.0</jeaf.x-fun.impl.version>
+	</properties>
+
+	<modules>
+		<module>jeaf-workload-api</module>
+		<module>jeaf-workload-rest-api</module>
+		<module>jeaf-workload-servlet-api</module>
+	</modules>
+
+</project>
